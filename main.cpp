@@ -1,9 +1,11 @@
 // Лабораторная работа № 2. Вариант 13, 12.
 // Выполнил: Мирошниченко Д.С., Логинов Л.Д. , группа ПИ-64.
+
 #include "loginov.h"
+#include "miroshnichenko.h"
+
 #include <iostream>
 #include <Windows.h>
-#include <cmath>
 using namespace std;
 // ===== Расчётные функции варианта =====
 
@@ -18,6 +20,8 @@ int main() {
 		cout << "1. Объем\n";
 		cout << "2. Площадь поверхности\n";
 		cout << "3. Диагональ\n";
+		cout << "4. Объем\n";
+		cout << "5. Площадь\n";
 		cout << "0. Выход\n";
 		cout << "Выберите пункт: ";
 		cin >> choice;
@@ -39,6 +43,16 @@ int main() {
 			break;
 		case 0:
 			cout << "Работа завершена.\n";
+			break;
+		case 4:
+			cout << "Введите введите стороны a, b, c: ";
+			cin >> a >> b >> c;
+			cout << "Объем = " << boxVolume(a, b, c) << "метров квадратных" << "\n";
+			break;
+		case 5:
+			cout << "Введите стороны a, b, c: ";
+			cin >> a >> b >> c;
+			cout << "Площадь = " << boxSurface(a, b, c) << "м кубических" << "\n";
 			break;
 		default:
 			cout << "Такого пункта нет.\n";
